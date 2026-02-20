@@ -1,0 +1,32 @@
+{
+  "name": "express-mongodb",
+  "version": "1.0.0",
+  "description": "Use mongoDB mongoose ODM and practice express persistance",
+  "keywords": [
+    "Express",
+    "MongoDB",
+    "Mongoose",
+    "Git"
+  ],
+  "homepage": "https://github.com/RitobrotoMukherjee/Node-BE-practice#README.md",
+  "bugs": {
+    "url": "https://github.com/RitobrotoMukherjee/Node-BE-practice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RitobrotoMukherjee/Node-BE-practice.git"
+  },
+  "license": "MIT",
+  "author": "Ritobroto Mukherjee",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "serve": "node --watch index.js"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}

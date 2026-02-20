@@ -13,6 +13,12 @@
 - Node JS
 - NPM
 - Express
+- mongoDB
+- Mongoose
+- Auth - server session
+- EJS
+- Auth - JWT
+- API
 - Terminal
 
 ## Author
