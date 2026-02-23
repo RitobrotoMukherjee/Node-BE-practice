@@ -1,0 +1,31 @@
+{
+  "name": "book-store-using-postgres",
+  "version": "1.0.0",
+  "description": "Learn postgres with nodejs and drizzle by creating a project",
+  "keywords": [
+    "node",
+    "express",
+    "docker",
+    "drizzle",
+    "postgres",
+    "sql",
+    "orm"
+  ],
+  "license": "MIT",
+  "author": "Ritobroto Mukherjee",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.0",
+    "dotenv": "^17.3.1",
+    "drizzle-orm": "^0.45.1",
+    "pg": "^8.18.0"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.9"
+  }
+}

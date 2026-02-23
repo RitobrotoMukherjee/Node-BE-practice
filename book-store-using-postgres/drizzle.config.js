@@ -1,0 +1,15 @@
+const dotenv = require('dotenv');
+const { defineConfig } = require('drizzle-kit');
+
+dotenv.config();
+
+const config = defineConfig({
+    dialect: 'postgresql',
+    schema: './db/schema',
+    out: './drizzle',
+    dbCredentials: {
+        url: process.env.DATABASE_URL,
+    }
+});
+
+module.exports = config;
