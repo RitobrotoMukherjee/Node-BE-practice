@@ -10,4 +10,6 @@ const userSchema = table('users', {
     t.uniqueIndex('email_unique_idx').on(table.email)
 ]);
 
-module.exports = userSchema;
+module.exports = {
+    userSchema
+};
